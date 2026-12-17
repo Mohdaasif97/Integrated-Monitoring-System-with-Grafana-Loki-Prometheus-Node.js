@@ -17,7 +17,7 @@ const logger = winston.createLogger({
   transports: [
     new winston.transports.Console(),
     new LokiTransport({
-      host: "http://yourip:3100",
+      host: "http://loki:3100",
       labels: { 
         job: 'express-app',
         service: 'monitoring-app'
