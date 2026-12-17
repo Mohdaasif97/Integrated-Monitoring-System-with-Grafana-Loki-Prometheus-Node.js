@@ -206,3 +206,6 @@ setInterval(() => {
     logger.error('Background task failed', { task });
   }
 }, 30000);
+app.listen(PORT, '0.0.0.0', () => {
+  logger.info('Server started', { port: PORT });
+});
