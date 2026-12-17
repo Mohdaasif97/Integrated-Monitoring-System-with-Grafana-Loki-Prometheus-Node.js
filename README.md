@@ -17,24 +17,26 @@ I created this integrated monitoring stack to showcase complete application obse
 
 1. **Clone and setup the Node.js application:**
 ```bash
-npm install
+git clone YOUR_REPOSITORY_URL
+cd Integrated-Monitoring-System-with-Grafana-Loki-Prometheus-Node.js
 ```
 
 2. **Start the monitoring stack:**
 ```bash
-docker-compose up -d
+docker-compose up --build -d
 ```
 
-3. **Deploy the Node.js application:**
+3. **docker-compose ps**
 ```bash
-npm start
+docker-compose ps
 ```
 
 4. **Generate some traffic:**
 ```bash
-curl http://localhost:3000/api/health
+curl http://localhost:3000/health
 curl http://localhost:3000/api/users
-curl http://localhost:3000/api/metrics
+curl http://localhost:3000/metrics
+curl http://localhost:3000/api/error
 ```
 
 ## How to See It Working
