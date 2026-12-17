@@ -18,7 +18,6 @@ I created this integrated monitoring stack to showcase complete application obse
 1. **Clone and setup the Node.js application:**
 ```bash
 npm install
-npm run build
 ```
 
 2. **Start the monitoring stack:**
